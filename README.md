@@ -3,7 +3,7 @@
 > **Full-Stack Spatial Web Developer & AI Data Specialist**  
 > 4+ years in multimodal LLM evaluation, dataset auditing, and full-stack spatial web apps.
 
-### 🌐 [0datadan.github.io](https://0datadan.github.io)
+### 🌐 [https://danielperez.app/](https://danielperez.app/)
 *Explore my portfolio for interactive web projects, custom Three.js components, and architecture notes.*
 
 ---
@@ -26,4 +26,4 @@ I build browser-based tools that ingest, process, and render real-world spatial 
 ---
 
 ### 📬 Connect
-[LinkedIn](https://www.linkedin.com/in/daniel-perez1/) • [Portfolio](https://0datadan.github.io)
+[LinkedIn](https://www.linkedin.com/in/daniel-perez1/) • [Portfolio](https://danielperez.app)
