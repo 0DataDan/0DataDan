@@ -1,29 +1,30 @@
 # Daniel Perez
 
-> **Full-Stack Spatial Web Developer & AI Data Specialist**  
-> 4+ years in multimodal LLM evaluation, dataset auditing, and full-stack spatial web apps.
+**AI Data Analyst · Interactive 3D & Geospatial Web Projects**
 
-### 🌐 [https://danielperez.app/](https://danielperez.app/)
-*Explore my portfolio for interactive web projects, custom Three.js components, and architecture notes.*
+4+ years in AI/LLM data evaluation, dataset auditing, and model output QA. Outside of data work, I build browser-based 3D and geospatial tools with JavaScript, Three.js, and Python.
 
----
-
-### ⚙️ Focus
-I build browser-based tools that ingest, process, and render real-world spatial data. My work connects Python backend data pipelines with responsive JavaScript frontends and WebGL graphics.
-
-- **Stack:** Python, JavaScript (ES6+), FastAPI, Three.js
-- **Geospatial & AI:** Rasterio, Folium, Streamlit, ChromaDB
-- **Validation:** 4+ years in dataset auditing, prompt evaluation, and model output validation.
-- **Certifications:** Google AI Professional, NASA ARSET (Fundamentals of Remote Sensing)
+**Portfolio:** [danielperez.app](https://danielperez.app/)
 
 ---
 
-### 🔬 Featured Architecture
+### Focus
 
-- **[NOVA Observatory](https://github.com/0DataDan/universe-explorer):** A full-stack 3D space map pairing a FastAPI ephemeris data backend with a custom Three.js frontend for 60-FPS orbital animations and guided camera paths.
-- **[Urban Heat Explorer](https://github.com/0DataDan/urban-heat-explorer):** A microclimate analytics tool that processes 30-meter Landsat 8/9 multispectral satellite rasters via Rasterio to compute Land Surface Temperature (LST) and vegetative indices over urban maps.
+I like working at the intersection of structured data and visual systems—connecting Python data pipelines and real-world elevation or catalog datasets to interactive browser interfaces.
 
----
+- **Web & 3D:** JavaScript (ES6+), Three.js, HTML/CSS, Node.js (`node --test`)
+- **Python & Geospatial:** Python, FastAPI, Rasterio, Folium, Streamlit, ChromaDB
+- **AI Evaluation:** 4+ years in dataset auditing, classification workflows, and LLM response validation
+- **Certifications:** Google AI Professional · NASA ARSET (Fundamentals of Remote Sensing)
 
-### 📬 Connect
-[LinkedIn](https://www.linkedin.com/in/daniel-perez1/) • [Portfolio](https://danielperez.app)
+### Selected Projects
+
+- **[NOVA Observatory](https://github.com/0DataDan/universe-explorer)** — Interactive 3D solar system and star map built with Three.js and Python, combining NASA/JPL/ESA catalog data with orbital animations and a narrated guided tour.
+- **[MORPH](https://github.com/0DataDan/morph)** ([Live](https://danielperez.app/morph/)) — Browser-based 3D voxel terrain and self-healing mesh-routing simulation using Three.js `InstancedMesh`, a custom binary `MinHeap`, and $A^*$ pathfinding across multiple elevation profiles.
+- **[Urban Heat Explorer](https://github.com/0DataDan/urban-heat-explorer)** — Geospatial dashboard processing 30-meter Landsat 8/9 satellite rasters with Rasterio and Folium to map Land Surface Temperature (LST) and vegetation indices.
+
+### Connect
+
+- [danielperez.app](https://danielperez.app/)
+- [LinkedIn](https://www.linkedin.com/in/daniel1perez/)
+- `contact@danielperez.app`
