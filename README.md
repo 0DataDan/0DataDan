@@ -19,5 +19,9 @@
 </p>
 
 <p align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="Language Stack and Recent Activity" />
+</p>
+
+<p align="center">
   <sub><strong>Certifications:</strong> NASA ARSET Fundamentals of Remote Sensing · NASA ARSET Remote Sensing for Air Quality Applications · Google AI Professional Certificate</sub>
 </p>
