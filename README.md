@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="./assets/status.svg" width="100%" alt="Availability and Core Stack" />
-</p>
-
-<p align="center">
   <a href="https://danielperez.app"><img src="https://img.shields.io/badge/PORTFOLIO-0284C7?style=for-the-badge" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/daniel-perez1/"><img src="https://img.shields.io/badge/LINKEDIN-1E293B?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;
   <a href="https://nova-observatory.vercel.app"><img src="https://img.shields.io/badge/NOVA_OBSERVATORY-1E293B?style=for-the-badge" alt="NOVA Observatory" /></a>&nbsp;
   <a href="https://nebra-neon.vercel.app"><img src="https://img.shields.io/badge/NEBRA-1E293B?style=for-the-badge" alt="NEBRA Sky Radar" /></a>&nbsp;
   <a href="mailto:contact@danielperez.app"><img src="https://img.shields.io/badge/EMAIL-4F46E5?style=for-the-badge" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/status.svg" width="100%" alt="Availability and Core Stack" />
 </p>
 
 <p align="center">
