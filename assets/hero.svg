@@ -1,0 +1,133 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A12"/>
+      <stop offset="55%" stop-color="#0A1222"/>
+      <stop offset="100%" stop-color="#0D1928"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="81.6%" cy="56.3%" r="32%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="776" y1="83" x2="735" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .sweep { transform-origin: 735px 124px; animation: spin 10s linear infinite; }
+    .orbit { transform-origin: 735px 124px; animation: spin 26s linear infinite; }
+    .orbit-slow { transform-origin: 735px 124px; animation: spin 44s linear infinite reverse; }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- Card Base -->
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1.25"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="12" fill="url(#glow)"/>
+
+  <!-- Subtle Starfield -->
+  <g fill="#94A3B8">
+    <circle cx="112" cy="46" r="0.9" opacity="0.35"/>
+    <circle cx="248" cy="30" r="1.1" opacity="0.22"/>
+    <circle cx="390" cy="54" r="0.8" opacity="0.3"/>
+    <circle cx="515" cy="36" r="1.2" opacity="0.28"/>
+    <circle cx="565" cy="92" r="0.9" opacity="0.25"/>
+    <circle cx="485" cy="176" r="1" opacity="0.22"/>
+    <circle cx="595" cy="164" r="1.1" opacity="0.35"/>
+    <circle cx="642" cy="68" r="0.8" opacity="0.3"/>
+    <circle cx="842" cy="84" r="1" opacity="0.28"/>
+    <circle cx="854" cy="176" r="0.9" opacity="0.25"/>
+    <circle cx="318" cy="182" r="0.8" opacity="0.2"/>
+  </g>
+
+  <!-- Clean Unboxed Top Metadata -->
+  <text x="40" y="34" fill="#64748B" font-size="10" font-weight="500" letter-spacing="2" class="mono">0DATADAN</text>
+  <text x="860" y="34" text-anchor="end" fill="#64748B" font-size="10" font-weight="500" letter-spacing="1.6" class="mono">3D · GEOSPATIAL · MULTIMODAL AI</text>
+
+  <!-- Left Vertical Accent Rule + Name Block -->
+  <rect x="40" y="72" width="3.5" height="82" rx="1.75" fill="url(#rule)"/>
+  <text x="58" y="108" fill="#F8FAFC" font-size="38" font-weight="700" letter-spacing="-0.6" class="sans">Daniel Perez</text>
+  <text x="58" y="134" fill="#94A3B8" font-size="15.5" font-weight="400" class="sans">Interactive 3D &amp; Geospatial Systems  ·  AI Data Evaluation</text>
+  <text x="58" y="154" fill="#38BDF8" font-size="12" letter-spacing="0.8" class="mono">danielperez.app</text>
+
+  <!-- Bottom Left Telemetry Scale -->
+  <g transform="translate(40, 188)" fill="#334155">
+    <rect x="0" y="0" width="1.5" height="8"/>
+    <rect x="14" y="3" width="1.5" height="5"/>
+    <rect x="28" y="3" width="1.5" height="5"/>
+    <rect x="42" y="0" width="1.5" height="8"/>
+    <rect x="56" y="3" width="1.5" height="5"/>
+    <rect x="70" y="3" width="1.5" height="5"/>
+    <rect x="84" y="0" width="1.5" height="8" fill="#38BDF8"/>
+    <rect x="98" y="3" width="1.5" height="5"/>
+    <rect x="112" y="3" width="1.5" height="5"/>
+    <rect x="126" y="0" width="1.5" height="8"/>
+    <rect x="140" y="3" width="1.5" height="5"/>
+    <rect x="154" y="3" width="1.5" height="5"/>
+    <rect x="168" y="0" width="1.5" height="8"/>
+    <text x="184" y="8" fill="#475569" font-size="9.5" letter-spacing="1.2" class="mono">AZ 357.1°  EL +28.9°  J2000</text>
+  </g>
+
+  <!-- Right-Side Precision Orbital Radar -->
+  <g>
+    <!-- Rotating Radar Sweep Wedge -->
+    <g class="sweep">
+      <path d="M 735 124 L 735 66 A 58 58 0 0 1 776 83 Z" fill="url(#sweepGrad)"/>
+      <line x1="735" y1="124" x2="776" y2="83" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <!-- Concentric Rings -->
+    <circle cx="735" cy="124" r="58" stroke="#1E293B" stroke-width="1" stroke-dasharray="2.5 3.5"/>
+    <circle cx="735" cy="124" r="38" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="735" cy="124" r="19" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Subtle Crosshair -->
+    <line x1="677" y1="124" x2="793" y2="124" stroke="#1E293B" stroke-opacity="0.65" stroke-width="1"/>
+    <line x1="735" y1="66" x2="735" y2="182" stroke="#1E293B" stroke-opacity="0.65" stroke-width="1"/>
+
+    <!-- Cardinal Perimeter Ticks -->
+    <g stroke="#334155" stroke-width="1">
+      <line x1="735" y1="61" x2="735" y2="66"/>
+      <line x1="735" y1="182" x2="735" y2="187"/>
+      <line x1="672" y1="124" x2="677" y2="124"/>
+      <line x1="793" y1="124" x2="798" y2="124"/>
+      <!-- Intercardinal Micro Ticks -->
+      <line x1="776" y1="83" x2="779" y2="80"/>
+      <line x1="694" y1="83" x2="691" y2="80"/>
+      <line x1="776" y1="165" x2="779" y2="168"/>
+      <line x1="694" y1="165" x2="691" y2="168"/>
+    </g>
+
+    <!-- Micro Degree Markings -->
+    <text x="735" y="56" text-anchor="middle" fill="#475569" font-size="8.5" class="mono">0°</text>
+    <text x="803" y="127" text-anchor="start" fill="#475569" font-size="8.5" class="mono">90°</text>
+    <text x="735" y="198" text-anchor="middle" fill="#475569" font-size="8.5" class="mono">180°</text>
+    <text x="667" y="127" text-anchor="end" fill="#475569" font-size="8.5" class="mono">270°</text>
+
+    <!-- Center Core -->
+    <circle cx="735" cy="124" r="4.5" fill="#F59E0B"/>
+    <circle cx="735" cy="124" r="9" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+
+    <!-- Orbiting Node 1 (Cyan) -->
+    <g class="orbit">
+      <circle cx="773" cy="124" r="3.5" fill="#38BDF8"/>
+      <circle cx="773" cy="124" r="7" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <!-- Orbiting Node 2 (Outer Gold) -->
+    <g class="orbit-slow">
+      <circle cx="735" cy="66" r="3" fill="#F59E0B"/>
+    </g>
+  </g>
+</svg>

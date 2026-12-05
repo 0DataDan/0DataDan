@@ -1,30 +1,23 @@
-# Daniel Perez
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Daniel Perez — Interactive 3D & Geospatial Systems" />
+</p>
 
-**AI Data Analyst · Interactive 3D & Geospatial Web Projects**
+<p align="center">
+  <img src="./assets/status.svg" width="100%" alt="Availability and Core Stack" />
+</p>
 
-4+ years in AI/LLM data evaluation, dataset auditing, and model output QA. Outside of data work, I build browser-based 3D and geospatial tools with JavaScript, Three.js, and Python.
+<p align="center">
+  <a href="https://danielperez.app"><img src="https://img.shields.io/badge/PORTFOLIO-danielperez.app-0A1222?style=for-the-badge&labelColor=38BDF8&color=0A1222" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A1222?style=for-the-badge&labelColor=1E293B&color=0A1222" alt="LinkedIn" /></a>
+  <a href="https://nova-observatory.vercel.app"><img src="https://img.shields.io/badge/LIVE-NOVA-0A1222?style=for-the-badge&labelColor=0F172A&color=0A1222" alt="NOVA Observatory" /></a>
+  <a href="https://nebra-neon.vercel.app"><img src="https://img.shields.io/badge/LIVE-NEBRA-0A1222?style=for-the-badge&labelColor=0F172A&color=0A1222" alt="NEBRA Sky Radar" /></a>
+  <a href="mailto:contact@danielperez.app"><img src="https://img.shields.io/badge/CONTACT-EMAIL-0A1222?style=for-the-badge&labelColor=818CF8&color=0A1222" alt="Email" /></a>
+</p>
 
-**Portfolio:** [danielperez.app](https://danielperez.app/)
+<p align="center">
+  <img src="./assets/highlights.svg" width="100%" alt="Track Record and Shipped Projects" />
+</p>
 
----
-
-### Focus
-
-I like working at the intersection of structured data and visual systems—connecting Python data pipelines and real-world elevation or catalog datasets to interactive browser interfaces.
-
-- **Web & 3D:** JavaScript (ES6+), Three.js, HTML/CSS, Node.js (`node --test`)
-- **Python & Geospatial:** Python, FastAPI, Rasterio, Folium, Streamlit, ChromaDB
-- **AI Evaluation:** 4+ years in dataset auditing, classification workflows, and LLM response validation
-- **Certifications:** Google AI Professional · NASA ARSET (Fundamentals of Remote Sensing)
-
-### Selected Projects
-
-- **[NOVA Observatory](https://github.com/0DataDan/universe-explorer)** — Interactive 3D solar system and star map built with Three.js and Python, combining NASA/JPL/ESA catalog data with orbital animations and a narrated guided tour.
-- **[MORPH](https://github.com/0DataDan/morph)** ([Live](https://danielperez.app/morph/)) — Browser-based 3D voxel terrain and self-healing mesh-routing simulation using Three.js `InstancedMesh`, a custom binary `MinHeap`, and $A^*$ pathfinding across multiple elevation profiles.
-- **[Urban Heat Explorer](https://github.com/0DataDan/urban-heat-explorer)** — Geospatial dashboard processing 30-meter Landsat 8/9 satellite rasters with Rasterio and Folium to map Land Surface Temperature (LST) and vegetation indices.
-
-### Connect
-
-- [danielperez.app](https://danielperez.app/)
-- [LinkedIn](https://www.linkedin.com/in/daniel1perez/)
-- `contact@danielperez.app`
+<p align="center">
+  <sub><strong>Certifications:</strong> NASA ARSET Fundamentals of Remote Sensing · NASA ARSET Remote Sensing for Air Quality Applications · Google AI Professional Certificate</sub>
+</p>

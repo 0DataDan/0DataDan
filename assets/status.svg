@@ -1,0 +1,154 @@
+<svg width="900" height="148" viewBox="0 0 900 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A12"/>
+      <stop offset="55%" stop-color="#0A1222"/>
+      <stop offset="100%" stop-color="#0D1928"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1E293B" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Group 1: Core Build Stack (Cyan -> Slate) -->
+    <linearGradient id="buildFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1D34"/>
+      <stop offset="100%" stop-color="#091120"/>
+    </linearGradient>
+    <linearGradient id="buildStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#1E3A5F" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Group 2: Domain Specialties (Soft Indigo -> Slate) -->
+    <linearGradient id="domainFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121730"/>
+      <stop offset="100%" stop-color="#090F1E"/>
+    </linearGradient>
+    <linearGradient id="domainStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#312E81" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Subtle Glass Sheen Gradient -->
+    <linearGradient id="sheenCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheenIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Clip Paths for Each Pill -->
+    <clipPath id="clip1"><rect x="40" y="92" width="138" height="26" rx="6"/></clipPath>
+    <clipPath id="clip2"><rect x="188" y="92" width="156" height="26" rx="6"/></clipPath>
+    <clipPath id="clip3"><rect x="368" y="92" width="154" height="26" rx="6"/></clipPath>
+    <clipPath id="clip4"><rect x="532" y="92" width="146" height="26" rx="6"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .b1 { transform-origin: 753.75px 118px; animation: eq 3.4s ease-in-out infinite; }
+    .b2 { transform-origin: 772.75px 118px; animation: eq 2.9s ease-in-out infinite 0.4s; }
+    .b3 { transform-origin: 791.75px 118px; animation: eq 3.8s ease-in-out infinite 0.8s; }
+    .b4 { transform-origin: 810.75px 118px; animation: eq 2.6s ease-in-out infinite 0.2s; }
+    .b5 { transform-origin: 829.75px 118px; animation: eq 3.2s ease-in-out infinite 1.0s; }
+    .b6 { transform-origin: 848.75px 118px; animation: eq 3.6s ease-in-out infinite 0.6s; }
+    .sweep1 { animation: sheen 8s ease-in-out infinite; }
+    .sweep2 { animation: sheen 8s ease-in-out infinite 0.35s; }
+    .sweep3 { animation: sheen 8s ease-in-out infinite 1.4s; }
+    .sweep4 { animation: sheen 8s ease-in-out infinite 1.75s; }
+    @keyframes eq {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.45); }
+    }
+    @keyframes sheen {
+      0%, 62% { transform: translateX(-90px); opacity: 0; }
+      72% { opacity: 1; }
+      92% { opacity: 1; }
+      100% { transform: translateX(220px); opacity: 0; }
+    }
+  </style>
+
+  <!-- Card Base -->
+  <rect x="0.75" y="0.75" width="898.5" height="146.5" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1.25"/>
+  <!-- Subtle Top Hairline Accent -->
+  <line x1="24" y1="1.25" x2="876" y2="1.25" stroke="url(#topAccent)" stroke-width="1.25"/>
+
+  <!-- Top Row Metadata -->
+  <text x="40" y="34" font-size="10" font-weight="600" letter-spacing="1.6" class="mono">
+    <tspan fill="#38BDF8">AVAILABLE</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#94A3B8">REMOTE  ·  CONTRACT &amp; FULL-TIME</tspan>
+  </text>
+  <text x="860" y="34" text-anchor="end" fill="#94A3B8" font-size="11" letter-spacing="0.4" class="mono">contact@danielperez.app</text>
+
+  <!-- Primary Role Title -->
+  <text x="40" y="73" fill="#F8FAFC" font-size="22" font-weight="600" letter-spacing="-0.3" class="sans">AI Data Evaluation &amp; Spatial Web Systems</text>
+
+  <!-- Analogous Gradient Tags -->
+  <g font-size="11" font-weight="500" class="mono">
+    <!-- Tag 1: Build Stack -->
+    <rect x="40" y="92" width="138" height="26" rx="6" fill="url(#buildFill)" stroke="url(#buildStroke)" stroke-width="1"/>
+    <g clip-path="url(#clip1)">
+      <g class="sweep1">
+        <rect x="40" y="92" width="64" height="26" fill="url(#sheenCyan)"/>
+      </g>
+    </g>
+    <text x="109" y="109" text-anchor="middle" fill="#E0F2FE">Three.js · WebGL</text>
+
+    <!-- Tag 2: Build Stack -->
+    <rect x="188" y="92" width="156" height="26" rx="6" fill="url(#buildFill)" stroke="url(#buildStroke)" stroke-width="1"/>
+    <g clip-path="url(#clip2)">
+      <g class="sweep2">
+        <rect x="188" y="92" width="64" height="26" fill="url(#sheenCyan)"/>
+      </g>
+    </g>
+    <text x="266" y="109" text-anchor="middle" fill="#E0F2FE">JavaScript · Python</text>
+
+    <!-- Subtle Group Divider -->
+    <line x1="356" y1="97" x2="356" y2="113" stroke="#1E293B" stroke-width="1.25"/>
+
+    <!-- Tag 3: Domain Specialties -->
+    <rect x="368" y="92" width="154" height="26" rx="6" fill="url(#domainFill)" stroke="url(#domainStroke)" stroke-width="1"/>
+    <g clip-path="url(#clip3)">
+      <g class="sweep3">
+        <rect x="368" y="92" width="64" height="26" fill="url(#sheenIndigo)"/>
+      </g>
+    </g>
+    <text x="445" y="109" text-anchor="middle" fill="#E0E7FF">Multimodal AI · QA</text>
+
+    <!-- Tag 4: Domain Specialties -->
+    <rect x="532" y="92" width="146" height="26" rx="6" fill="url(#domainFill)" stroke="url(#domainStroke)" stroke-width="1"/>
+    <g clip-path="url(#clip4)">
+      <g class="sweep4">
+        <rect x="532" y="92" width="64" height="26" fill="url(#sheenIndigo)"/>
+      </g>
+    </g>
+    <text x="605" y="109" text-anchor="middle" fill="#E0E7FF">Geospatial · GIS</text>
+  </g>
+
+  <!-- Right-Side Minimal Signal / Telemetry Bars -->
+  <g>
+    <line x1="752" y1="118" x2="860" y2="118" stroke="#1E293B" stroke-width="1"/>
+    <rect x="752"   y="92" width="3.5" height="26" rx="1.5" fill="#334155" class="b1"/>
+    <rect x="761.5" y="100" width="3.5" height="18" rx="1.5" fill="#1E293B"/>
+    <rect x="771"   y="80" width="3.5" height="38" rx="1.5" fill="#38BDF8" fill-opacity="0.75" class="b2"/>
+    <rect x="780.5" y="96" width="3.5" height="22" rx="1.5" fill="#334155"/>
+    <rect x="790"   y="86" width="3.5" height="32" rx="1.5" fill="#38BDF8" fill-opacity="0.45" class="b3"/>
+    <rect x="799.5" y="104" width="3.5" height="14" rx="1.5" fill="#1E293B"/>
+    <rect x="809"   y="74" width="3.5" height="44" rx="1.5" fill="#38BDF8" class="b4"/>
+    <rect x="818.5" y="94" width="3.5" height="24" rx="1.5" fill="#334155"/>
+    <rect x="828"   y="84" width="3.5" height="34" rx="1.5" fill="#818CF8" fill-opacity="0.85" class="b5"/>
+    <rect x="837.5" y="98" width="3.5" height="20" rx="1.5" fill="#334155"/>
+    <rect x="847"   y="88" width="3.5" height="30" rx="1.5" fill="#38BDF8" fill-opacity="0.55" class="b6"/>
+    <rect x="856.5" y="102" width="3.5" height="16" rx="1.5" fill="#1E293B"/>
+  </g>
+</svg>
