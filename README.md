@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/daniel-perez1/"><img src="https://img.shields.io/badge/LINKEDIN-1E293B?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;
   <a href="https://nova-observatory.vercel.app"><img src="https://img.shields.io/badge/NOVA-1E293B?style=for-the-badge" alt="NOVA Observatory" /></a>&nbsp;
   <a href="https://nebra-neon.vercel.app"><img src="https://img.shields.io/badge/NEBRA-1E293B?style=for-the-badge" alt="NEBRA Sky Radar" /></a>&nbsp;
-  <a href="https://github.com/0DataDan/morph"><img src="https://img.shields.io/badge/MORPH-1E293B?style=for-the-badge" alt="MORPH" /></a>&nbsp;
+  <a href="https://danielperez.app/morph/"><img src="https://img.shields.io/badge/MORPH-1E293B?style=for-the-badge" alt="MORPH" /></a>&nbsp;
   <a href="mailto:contact@danielperez.app"><img src="https://img.shields.io/badge/EMAIL-4F46E5?style=for-the-badge" alt="Email" /></a>
 </p>
 
