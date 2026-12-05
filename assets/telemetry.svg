@@ -93,7 +93,7 @@
 
   <!-- Clipped Scrolling Log Viewport -->
   <g clip-path="url(#termClip)">
-    <g class="log-scroll" font-size="10.5" class="mono">
+    <g class="log-scroll mono" font-size="10.5">
       <!-- Loop Set 1 -->
       <text x="404" y="66"><tspan fill="#38BDF8">a4f91c2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan</tspan></text>
       <text x="404" y="88"><tspan fill="#5C9DF8">8b2d4e1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add dedicated Sky Map view</tspan></text>
