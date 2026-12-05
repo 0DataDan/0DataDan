@@ -17,12 +17,28 @@
       <stop offset="0%" stop-color="#818CF8"/>
       <stop offset="100%" stop-color="#6366F1"/>
     </linearGradient>
+    <linearGradient id="termFadeTop" x1="0" y1="47" x2="0" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050912" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#050912" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="termFadeBottom" x1="0" y1="152" x2="0" y2="171" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050912" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050912" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="391" y="47" width="472" height="124"/>
+    </clipPath>
   </defs>
 
   <style>
     .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .log-scroll { animation: scrollLog 16s linear infinite; }
     .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes scrollLog {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-176px); }
+    }
     @keyframes blink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
@@ -63,53 +79,44 @@
   <!-- Center Hairline Divider -->
   <line x1="364" y1="22" x2="364" y2="170" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- RIGHT COLUMN: Minimal git log Terminal -->
+  <!-- RIGHT COLUMN: Scrolling git log Terminal -->
   <rect x="390" y="20" width="474" height="152" rx="8" fill="#050912" stroke="#1E293B" stroke-width="1"/>
   <line x1="390" y1="46" x2="864" y2="46" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Terminal Header Prompt -->
+  <!-- Terminal Header Prompt + Live Cursor -->
   <text x="404" y="37" font-size="10.5" class="mono">
     <tspan fill="#38BDF8">$</tspan>
-    <tspan fill="#94A3B8"> git log --oneline -n 4</tspan>
+    <tspan fill="#94A3B8"> git log --oneline</tspan>
   </text>
+  <rect x="536" y="27.5" width="6" height="11" rx="1" fill="#38BDF8" class="cursor"/>
   <text x="850" y="37" text-anchor="end" fill="#475569" font-size="10" letter-spacing="0.8" class="mono">main</text>
 
-  <!-- Commit Entries -->
-  <g font-size="10.5" class="mono">
-    <text x="404" y="71">
-      <tspan fill="#38BDF8">a4f91c2</tspan>
-      <tspan fill="#475569">  </tspan>
-      <tspan fill="#E2E8F0">nebra</tspan>
-      <tspan fill="#64748B"> · </tspan>
-      <tspan fill="#94A3B8">horizon panorama drag-to-pan &amp; PWA</tspan>
-    </text>
+  <!-- Clipped Scrolling Log Viewport -->
+  <g clip-path="url(#termClip)">
+    <g class="log-scroll" font-size="10.5" class="mono">
+      <!-- Loop Set 1 -->
+      <text x="404" y="66"><tspan fill="#38BDF8">a4f91c2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan</tspan></text>
+      <text x="404" y="88"><tspan fill="#5C9DF8">8b2d4e1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add dedicated Sky Map view</tspan></text>
+      <text x="404" y="110"><tspan fill="#38BDF8">7c3e8b1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">move hover telemetry bar</tspan></text>
+      <text x="404" y="132"><tspan fill="#818CF8">5f1a9c0</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">add top clearance for cards</tspan></text>
+      <text x="404" y="154"><tspan fill="#38BDF8">9d1a6f4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">relax MediaPipe hand lock threshold</tspan></text>
+      <text x="404" y="176"><tspan fill="#818CF8">e2b40d9</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">custom instrument SVG profile</tspan></text>
+      <text x="404" y="198"><tspan fill="#5C9DF8">3a8c7b2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">morph</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">elevation-weighted Min-Heap A*</tspan></text>
+      <text x="404" y="220"><tspan fill="#64748B">6d0e5a3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">pulsar</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">webcam gesture rhythm engine</tspan></text>
 
-    <text x="404" y="94">
-      <tspan fill="#5C9DF8">7c3e8b1</tspan>
-      <tspan fill="#475569">  </tspan>
-      <tspan fill="#E2E8F0">portfolio</tspan>
-      <tspan fill="#64748B"> · </tspan>
-      <tspan fill="#94A3B8">pulsar card &amp; hover telemetry</tspan>
-    </text>
+      <!-- Loop Set 2 (Exact Duplicate Offset by +176px for Seamless Loop) -->
+      <text x="404" y="242"><tspan fill="#38BDF8">a4f91c2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan</tspan></text>
+      <text x="404" y="264"><tspan fill="#5C9DF8">8b2d4e1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add dedicated Sky Map view</tspan></text>
+      <text x="404" y="286"><tspan fill="#38BDF8">7c3e8b1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">move hover telemetry bar</tspan></text>
+      <text x="404" y="308"><tspan fill="#818CF8">5f1a9c0</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">add top clearance for cards</tspan></text>
+      <text x="404" y="330"><tspan fill="#38BDF8">9d1a6f4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">relax MediaPipe hand lock threshold</tspan></text>
+      <text x="404" y="352"><tspan fill="#818CF8">e2b40d9</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">custom instrument SVG profile</tspan></text>
+      <text x="404" y="374"><tspan fill="#5C9DF8">3a8c7b2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">morph</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">elevation-weighted Min-Heap A*</tspan></text>
+      <text x="404" y="396"><tspan fill="#64748B">6d0e5a3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">pulsar</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">webcam gesture rhythm engine</tspan></text>
+    </g>
 
-    <text x="404" y="117">
-      <tspan fill="#818CF8">e2b40d9</tspan>
-      <tspan fill="#475569">  </tspan>
-      <tspan fill="#E2E8F0">0DataDan</tspan>
-      <tspan fill="#64748B"> · </tspan>
-      <tspan fill="#94A3B8">custom instrument SVG profile</tspan>
-    </text>
-
-    <text x="404" y="140">
-      <tspan fill="#64748B">9d1a6f4</tspan>
-      <tspan fill="#475569">  </tspan>
-      <tspan fill="#E2E8F0">nova</tspan>
-      <tspan fill="#64748B"> · </tspan>
-      <tspan fill="#94A3B8">low-light spatial mode hint</tspan>
-    </text>
+    <!-- Soft Edge Fades -->
+    <rect x="391" y="47" width="472" height="16" fill="url(#termFadeTop)"/>
+    <rect x="391" y="152" width="472" height="19" fill="url(#termFadeBottom)"/>
   </g>
-
-  <!-- Active Idle Prompt + Blinking Cursor -->
-  <text x="404" y="162" fill="#38BDF8" font-size="10.5" class="mono">$</text>
-  <rect x="418" y="152" width="6.5" height="11.5" rx="1" fill="#38BDF8" class="cursor"/>
 </svg>
