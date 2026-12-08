@@ -50,27 +50,27 @@
 
   <!-- LEFT COLUMN: Language Stack -->
   <text x="36" y="34" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1.6" class="mono">LANGUAGE STACK</text>
-  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">498 CONTRIBS · 2026</text>
+  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">512 CONTRIBS · 2026</text>
 
   <text x="36" y="61" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">JavaScript</text>
-  <text x="336" y="61" text-anchor="end" fill="#38BDF8" font-size="10.5" class="mono">63%</text>
+  <text x="336" y="61" text-anchor="end" fill="#38BDF8" font-size="10.5" class="mono">66%</text>
   <rect x="36" y="68" width="300" height="5.5" rx="2.75" fill="#0F172A"/>
-  <rect x="36" y="68" width="189" height="5.5" rx="2.75" fill="url(#bar1)"/>
+  <rect x="36" y="68" width="198" height="5.5" rx="2.75" fill="url(#bar1)"/>
 
   <text x="36" y="94" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">HTML</text>
-  <text x="336" y="94" text-anchor="end" fill="#94A3B8" font-size="10.5" class="mono">24%</text>
+  <text x="336" y="94" text-anchor="end" fill="#94A3B8" font-size="10.5" class="mono">21%</text>
   <rect x="36" y="101" width="300" height="5.5" rx="2.75" fill="#0F172A"/>
-  <rect x="36" y="101" width="72" height="5.5" rx="2.75" fill="url(#bar2)"/>
+  <rect x="36" y="101" width="63" height="5.5" rx="2.75" fill="url(#bar2)"/>
 
   <text x="36" y="127" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">CSS</text>
-  <text x="336" y="127" text-anchor="end" fill="#818CF8" font-size="10.5" class="mono">7%</text>
+  <text x="336" y="127" text-anchor="end" fill="#818CF8" font-size="10.5" class="mono">8%</text>
   <rect x="36" y="134" width="300" height="5.5" rx="2.75" fill="#0F172A"/>
-  <rect x="36" y="134" width="21" height="5.5" rx="2.75" fill="url(#bar3)"/>
+  <rect x="36" y="134" width="24" height="5.5" rx="2.75" fill="url(#bar3)"/>
 
   <text x="36" y="160" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">Python</text>
-  <text x="336" y="160" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">6%</text>
+  <text x="336" y="160" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">5%</text>
   <rect x="36" y="167" width="300" height="5.5" rx="2.75" fill="#0F172A"/>
-  <rect x="36" y="167" width="18" height="5.5" rx="2.75" fill="#64748B"/>
+  <rect x="36" y="167" width="15" height="5.5" rx="2.75" fill="#64748B"/>
 
   <!-- Center Hairline Divider -->
   <line x1="364" y1="22" x2="364" y2="170" stroke="#1E293B" stroke-width="1"/>
@@ -90,22 +90,22 @@
   <!-- Clipped Scrolling Log Viewport -->
   <g clip-path="url(#termClip)">
     <g class="log-scroll mono" font-size="10.5">
-      <text x="404" y="66"><tspan fill="#38BDF8">6d36bce</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Point MORPH badge to live app</tspan></text>
-      <text x="404" y="88"><tspan fill="#5C9DF8">fc505e6</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Shorten NOVA badge and add MORPH link</tspan></text>
-      <text x="404" y="110"><tspan fill="#38BDF8">c08afb1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan on Horizon Pa…</tspan></text>
-      <text x="404" y="132"><tspan fill="#818CF8">1200006</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Experiment B: 360-degree Horizon Panorama Sky…</tspan></text>
-      <text x="404" y="154"><tspan fill="#38BDF8">d31bd81</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Experiment A: Planisphere Sky Map with constel…</tspan></text>
-      <text x="404" y="176"><tspan fill="#818CF8">3e301b0</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add dedicated Sky Map tab with interacti…</tspan></text>
-      <text x="404" y="198"><tspan fill="#5C9DF8">845a710</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add persistent Sonar Mute toggle and ful…</tspan></text>
-      <text x="404" y="220"><tspan fill="#64748B">ecdb1bd</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6: add star-hopping context anchors to Sky…</tspan></text>
-      <text x="404" y="242"><tspan fill="#38BDF8">6d36bce</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Point MORPH badge to live app</tspan></text>
-      <text x="404" y="264"><tspan fill="#5C9DF8">fc505e6</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Shorten NOVA badge and add MORPH link</tspan></text>
-      <text x="404" y="286"><tspan fill="#38BDF8">c08afb1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan on Horizon Pa…</tspan></text>
-      <text x="404" y="308"><tspan fill="#818CF8">1200006</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Experiment B: 360-degree Horizon Panorama Sky…</tspan></text>
-      <text x="404" y="330"><tspan fill="#38BDF8">d31bd81</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Experiment A: Planisphere Sky Map with constel…</tspan></text>
-      <text x="404" y="352"><tspan fill="#818CF8">3e301b0</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add dedicated Sky Map tab with interacti…</tspan></text>
-      <text x="404" y="374"><tspan fill="#5C9DF8">845a710</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add persistent Sonar Mute toggle and ful…</tspan></text>
-      <text x="404" y="396"><tspan fill="#64748B">ecdb1bd</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6: add star-hopping context anchors to Sky…</tspan></text>
+      <text x="404" y="66"><tspan fill="#38BDF8">2684d17</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add Auto-scaled depth, multi-section chun…</tspan></text>
+      <text x="404" y="88"><tspan fill="#5C9DF8">03e179e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add Deck Depth selector (6/10/15 cards),…</tspan></text>
+      <text x="404" y="110"><tspan fill="#38BDF8">a5c0f11</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.3: prioritize free-tier Flash-Lite models…</tspan></text>
+      <text x="404" y="132"><tspan fill="#818CF8">b177b44</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.2: add gemini-4-hydrogen and gemini-3.6-fl…</tspan></text>
+      <text x="404" y="154"><tspan fill="#38BDF8">d8d3200</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: switch compiler to gemini-3.5-flash-lit…</tspan></text>
+      <text x="404" y="176"><tspan fill="#818CF8">03e396d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: update Gemini compiler to gemini-3.5-fl…</tspan></text>
+      <text x="404" y="198"><tspan fill="#5C9DF8">6d36bce</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Point MORPH badge to live app</tspan></text>
+      <text x="404" y="220"><tspan fill="#64748B">fc505e6</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Shorten NOVA badge and add MORPH link</tspan></text>
+      <text x="404" y="242"><tspan fill="#38BDF8">2684d17</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add Auto-scaled depth, multi-section chun…</tspan></text>
+      <text x="404" y="264"><tspan fill="#5C9DF8">03e179e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add Deck Depth selector (6/10/15 cards),…</tspan></text>
+      <text x="404" y="286"><tspan fill="#38BDF8">a5c0f11</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.3: prioritize free-tier Flash-Lite models…</tspan></text>
+      <text x="404" y="308"><tspan fill="#818CF8">b177b44</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.2: add gemini-4-hydrogen and gemini-3.6-fl…</tspan></text>
+      <text x="404" y="330"><tspan fill="#38BDF8">d8d3200</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: switch compiler to gemini-3.5-flash-lit…</tspan></text>
+      <text x="404" y="352"><tspan fill="#818CF8">03e396d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: update Gemini compiler to gemini-3.5-fl…</tspan></text>
+      <text x="404" y="374"><tspan fill="#5C9DF8">6d36bce</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Point MORPH badge to live app</tspan></text>
+      <text x="404" y="396"><tspan fill="#64748B">fc505e6</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Shorten NOVA badge and add MORPH link</tspan></text>
     </g>
     <rect x="391" y="47" width="472" height="16" fill="url(#termFadeTop)"/>
     <rect x="391" y="152" width="472" height="19" fill="url(#termFadeBottom)"/>
