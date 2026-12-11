@@ -50,7 +50,7 @@
 
   <!-- LEFT COLUMN: Language Stack -->
   <text x="36" y="34" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1.6" class="mono">LANGUAGE STACK</text>
-  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">512 CONTRIBS · 2026</text>
+  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">517 CONTRIBS · 2026</text>
 
   <text x="36" y="61" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">JavaScript</text>
   <text x="336" y="61" text-anchor="end" fill="#38BDF8" font-size="10.5" class="mono">66%</text>
@@ -90,22 +90,22 @@
   <!-- Clipped Scrolling Log Viewport -->
   <g clip-path="url(#termClip)">
     <g class="log-scroll mono" font-size="10.5">
-      <text x="404" y="66"><tspan fill="#38BDF8">2684d17</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add Auto-scaled depth, multi-section chun…</tspan></text>
-      <text x="404" y="88"><tspan fill="#5C9DF8">03e179e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add Deck Depth selector (6/10/15 cards),…</tspan></text>
-      <text x="404" y="110"><tspan fill="#38BDF8">a5c0f11</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.3: prioritize free-tier Flash-Lite models…</tspan></text>
-      <text x="404" y="132"><tspan fill="#818CF8">b177b44</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.2: add gemini-4-hydrogen and gemini-3.6-fl…</tspan></text>
-      <text x="404" y="154"><tspan fill="#38BDF8">d8d3200</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: switch compiler to gemini-3.5-flash-lit…</tspan></text>
-      <text x="404" y="176"><tspan fill="#818CF8">03e396d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: update Gemini compiler to gemini-3.5-fl…</tspan></text>
-      <text x="404" y="198"><tspan fill="#5C9DF8">c08afb1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan on Horizon Pa…</tspan></text>
-      <text x="404" y="220"><tspan fill="#64748B">1200006</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Experiment B: 360-degree Horizon Panorama Sky…</tspan></text>
-      <text x="404" y="242"><tspan fill="#38BDF8">2684d17</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add Auto-scaled depth, multi-section chun…</tspan></text>
-      <text x="404" y="264"><tspan fill="#5C9DF8">03e179e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add Deck Depth selector (6/10/15 cards),…</tspan></text>
-      <text x="404" y="286"><tspan fill="#38BDF8">a5c0f11</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.3: prioritize free-tier Flash-Lite models…</tspan></text>
-      <text x="404" y="308"><tspan fill="#818CF8">b177b44</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.2: add gemini-4-hydrogen and gemini-3.6-fl…</tspan></text>
-      <text x="404" y="330"><tspan fill="#38BDF8">d8d3200</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: switch compiler to gemini-3.5-flash-lit…</tspan></text>
-      <text x="404" y="352"><tspan fill="#818CF8">03e396d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.1: update Gemini compiler to gemini-3.5-fl…</tspan></text>
-      <text x="404" y="374"><tspan fill="#5C9DF8">c08afb1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.9: add 360-degree drag-to-pan on Horizon Pa…</tspan></text>
-      <text x="404" y="396"><tspan fill="#64748B">1200006</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Experiment B: 360-degree Horizon Panorama Sky…</tspan></text>
+      <text x="404" y="66"><tspan fill="#38BDF8">e62495a</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">seo &amp; security: add robots.txt, sitemap.xm…</tspan></text>
+      <text x="404" y="88"><tspan fill="#5C9DF8">6b4f164</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">polish: add custom SVG favicon, 1200x630 OG pre…</tspan></text>
+      <text x="404" y="110"><tspan fill="#38BDF8">b5902d0</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">security: escape AI card HTML, rate-limit &amp; ori…</tspan></text>
+      <text x="404" y="132"><tspan fill="#818CF8">3665bcf</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">security: add vercel.json inside static root fo…</tspan></text>
+      <text x="404" y="154"><tspan fill="#38BDF8">6781693</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">security: patch inquiry XSS, add Vercel securit…</tspan></text>
+      <text x="404" y="176"><tspan fill="#818CF8">2684d17</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add Auto-scaled depth, multi-section chun…</tspan></text>
+      <text x="404" y="198"><tspan fill="#5C9DF8">03e179e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add Deck Depth selector (6/10/15 cards),…</tspan></text>
+      <text x="404" y="220"><tspan fill="#64748B">a5c0f11</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.3: prioritize free-tier Flash-Lite models…</tspan></text>
+      <text x="404" y="242"><tspan fill="#38BDF8">e62495a</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">seo &amp; security: add robots.txt, sitemap.xm…</tspan></text>
+      <text x="404" y="264"><tspan fill="#5C9DF8">6b4f164</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">polish: add custom SVG favicon, 1200x630 OG pre…</tspan></text>
+      <text x="404" y="286"><tspan fill="#38BDF8">b5902d0</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">security: escape AI card HTML, rate-limit &amp; ori…</tspan></text>
+      <text x="404" y="308"><tspan fill="#818CF8">3665bcf</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">security: add vercel.json inside static root fo…</tspan></text>
+      <text x="404" y="330"><tspan fill="#38BDF8">6781693</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">security: patch inquiry XSS, add Vercel securit…</tspan></text>
+      <text x="404" y="352"><tspan fill="#818CF8">2684d17</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.8: add Auto-scaled depth, multi-section chun…</tspan></text>
+      <text x="404" y="374"><tspan fill="#5C9DF8">03e179e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.7: add Deck Depth selector (6/10/15 cards),…</tspan></text>
+      <text x="404" y="396"><tspan fill="#64748B">a5c0f11</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">loci</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">v1.6.3: prioritize free-tier Flash-Lite models…</tspan></text>
     </g>
     <rect x="391" y="47" width="472" height="16" fill="url(#termFadeTop)"/>
     <rect x="391" y="152" width="472" height="19" fill="url(#termFadeBottom)"/>
