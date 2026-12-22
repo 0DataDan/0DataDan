@@ -8,6 +8,8 @@
   <a href="https://nova-observatory.vercel.app"><img src="https://img.shields.io/badge/NOVA-1E293B?style=for-the-badge" alt="NOVA Observatory" /></a>&nbsp;
   <a href="https://nebra-neon.vercel.app"><img src="https://img.shields.io/badge/NEBRA-1E293B?style=for-the-badge" alt="NEBRA Sky Radar" /></a>&nbsp;
   <a href="https://danielperez.app/morph/"><img src="https://img.shields.io/badge/MORPH-1E293B?style=for-the-badge" alt="MORPH" /></a>&nbsp;
+  <a href="https://urban-heat-explorer-wup4fayw6cabmthbvsfawx.streamlit.app/"><img src="https://img.shields.io/badge/THERMA-1E293B?style=for-the-badge" alt="THERMA" /></a>&nbsp;
+  <a href="https://github.com/0DataDan/nasa-rag-engine"><img src="https://img.shields.io/badge/VERA-1E293B?style=for-the-badge" alt="VERA" /></a>&nbsp;
   <a href="mailto:contact@danielperez.app"><img src="https://img.shields.io/badge/EMAIL-4F46E5?style=for-the-badge" alt="Email" /></a>
 </p>
 

@@ -58,7 +58,7 @@
   <!-- Left Vertical Accent Rule + Name Block -->
   <rect x="40" y="72" width="3.5" height="82" rx="1.75" fill="url(#rule)"/>
   <text x="58" y="108" fill="#F8FAFC" font-size="38" font-weight="700" letter-spacing="-0.6" class="sans">Daniel Perez</text>
-  <text x="58" y="134" fill="#94A3B8" font-size="15.5" font-weight="400" class="sans">Interactive 3D &amp; Geospatial Systems  ·  AI Data Evaluation</text>
+  <text x="58" y="134" fill="#94A3B8" font-size="15.5" font-weight="400" class="sans">Applied AI &amp; Geospatial Software Engineer  ·  3D Web &amp; LLM Evals</text>
   <text x="58" y="154" fill="#38BDF8" font-size="12" letter-spacing="0.8" class="mono">danielperez.app</text>
 
   <!-- Bottom Left Telemetry Scale -->

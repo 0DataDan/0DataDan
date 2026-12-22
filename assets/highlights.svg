@@ -29,7 +29,7 @@
   <!-- Left Column: Primary Track Record Metric -->
   <text x="42" y="36" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1.6" class="mono">TRACK RECORD</text>
   <text x="42" y="88" fill="#F8FAFC" font-size="44" font-weight="700" letter-spacing="-1.2" class="sans">1,500+</text>
-  <text x="42" y="110" fill="#38BDF8" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mono">MONTHLY AI &amp; LLM EVALUATIONS</text>
+  <text x="42" y="110" fill="#38BDF8" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mono">APPLIED AI &amp; MODEL EVALUATION</text>
   <text x="42" y="131" fill="#94A3B8" font-size="12" font-weight="400" class="sans">4+ years · multimodal datasets &amp; edge-case QA</text>
 
   <!-- Center Hairline Divider -->
