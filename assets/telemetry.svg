@@ -50,7 +50,7 @@
 
   <!-- LEFT COLUMN: Language Stack -->
   <text x="36" y="34" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1.6" class="mono">LANGUAGE STACK</text>
-  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">624 CONTRIBS · 2026</text>
+  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">629 CONTRIBS · 2026</text>
 
   <text x="36" y="61" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">JavaScript</text>
   <text x="336" y="61" text-anchor="end" fill="#38BDF8" font-size="10.5" class="mono">66%</text>
@@ -90,22 +90,22 @@
   <!-- Clipped Scrolling Log Viewport -->
   <g clip-path="url(#termClip)">
     <g class="log-scroll mono" font-size="10.5">
-      <text x="404" y="66"><tspan fill="#38BDF8">014ab65</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(seo): remove em dash from title and…</tspan></text>
-      <text x="404" y="88"><tspan fill="#5C9DF8">1d212f2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hero): swap FastAPI stack pill for V…</tspan></text>
-      <text x="404" y="110"><tspan fill="#38BDF8">a49bcf3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">style(ui): remove redundant contact Resume…</tspan></text>
-      <text x="404" y="132"><tspan fill="#818CF8">2a3ae01</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(resume): add Daniel_Perez_Resume.pdf…</tspan></text>
-      <text x="404" y="154"><tspan fill="#38BDF8">790bd67</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(resume): add Daniel_Perez_Resume.pdf…</tspan></text>
-      <text x="404" y="176"><tspan fill="#818CF8">18aae2f</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs: add live Streamlit app link to…</tspan></text>
-      <text x="404" y="198"><tspan fill="#5C9DF8">8ad55b4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs: point VERA profile badge to live Stre…</tspan></text>
-      <text x="404" y="220"><tspan fill="#64748B">da1987c</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(vera): wire live Streamlit URL into 0…</tspan></text>
-      <text x="404" y="242"><tspan fill="#38BDF8">014ab65</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(seo): remove em dash from title and…</tspan></text>
-      <text x="404" y="264"><tspan fill="#5C9DF8">1d212f2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hero): swap FastAPI stack pill for V…</tspan></text>
-      <text x="404" y="286"><tspan fill="#38BDF8">a49bcf3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">style(ui): remove redundant contact Resume…</tspan></text>
-      <text x="404" y="308"><tspan fill="#818CF8">2a3ae01</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(resume): add Daniel_Perez_Resume.pdf…</tspan></text>
-      <text x="404" y="330"><tspan fill="#38BDF8">790bd67</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(resume): add Daniel_Perez_Resume.pdf…</tspan></text>
-      <text x="404" y="352"><tspan fill="#818CF8">18aae2f</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs: add live Streamlit app link to…</tspan></text>
-      <text x="404" y="374"><tspan fill="#5C9DF8">8ad55b4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs: point VERA profile badge to live Stre…</tspan></text>
-      <text x="404" y="396"><tspan fill="#64748B">da1987c</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(vera): wire live Streamlit URL into 0…</tspan></text>
+      <text x="404" y="66"><tspan fill="#38BDF8">a6799fe</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(seo): add 1200x630 NOVA social preview car…</tspan></text>
+      <text x="404" y="88"><tspan fill="#5C9DF8">e5ae1e4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs(readme): update hero preview with Ceres pl…</tspan></text>
+      <text x="404" y="110"><tspan fill="#38BDF8">273f46f</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(nova): showcase Ceres belt alignment…</tspan></text>
+      <text x="404" y="132"><tspan fill="#818CF8">9868b1b</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(sky): add scale-aware Milky Way skybox, st…</tspan></text>
+      <text x="404" y="154"><tspan fill="#38BDF8">07a2e3c</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(intro): unify NOVA dissolve and ecliptic s…</tspan></text>
+      <text x="404" y="176"><tspan fill="#818CF8">014ab65</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(seo): remove em dash from title and…</tspan></text>
+      <text x="404" y="198"><tspan fill="#5C9DF8">1d212f2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hero): swap FastAPI stack pill for V…</tspan></text>
+      <text x="404" y="220"><tspan fill="#64748B">a49bcf3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">style(ui): remove redundant contact Resume…</tspan></text>
+      <text x="404" y="242"><tspan fill="#38BDF8">a6799fe</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(seo): add 1200x630 NOVA social preview car…</tspan></text>
+      <text x="404" y="264"><tspan fill="#5C9DF8">e5ae1e4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs(readme): update hero preview with Ceres pl…</tspan></text>
+      <text x="404" y="286"><tspan fill="#38BDF8">273f46f</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(nova): showcase Ceres belt alignment…</tspan></text>
+      <text x="404" y="308"><tspan fill="#818CF8">9868b1b</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(sky): add scale-aware Milky Way skybox, st…</tspan></text>
+      <text x="404" y="330"><tspan fill="#38BDF8">07a2e3c</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(intro): unify NOVA dissolve and ecliptic s…</tspan></text>
+      <text x="404" y="352"><tspan fill="#818CF8">014ab65</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(seo): remove em dash from title and…</tspan></text>
+      <text x="404" y="374"><tspan fill="#5C9DF8">1d212f2</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hero): swap FastAPI stack pill for V…</tspan></text>
+      <text x="404" y="396"><tspan fill="#64748B">a49bcf3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">style(ui): remove redundant contact Resume…</tspan></text>
     </g>
     <rect x="391" y="47" width="472" height="16" fill="url(#termFadeTop)"/>
     <rect x="391" y="152" width="472" height="19" fill="url(#termFadeBottom)"/>
