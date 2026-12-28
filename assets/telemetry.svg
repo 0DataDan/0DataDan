@@ -50,7 +50,7 @@
 
   <!-- LEFT COLUMN: Language Stack -->
   <text x="36" y="34" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1.6" class="mono">LANGUAGE STACK</text>
-  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">660 CONTRIBS · 2026</text>
+  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">664 CONTRIBS · 2026</text>
 
   <text x="36" y="61" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">JavaScript</text>
   <text x="336" y="61" text-anchor="end" fill="#38BDF8" font-size="10.5" class="mono">64%</text>
@@ -90,20 +90,20 @@
   <!-- Clipped Scrolling Log Viewport -->
   <g clip-path="url(#termClip)">
     <g class="log-scroll mono" font-size="10.5">
-      <text x="404" y="66"><tspan fill="#38BDF8">786b98e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add weighted drag-to-rotate,…</tspan></text>
-      <text x="404" y="88"><tspan fill="#5C9DF8">f0a4476</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add HUD control icons and ba…</tspan></text>
-      <text x="404" y="110"><tspan fill="#38BDF8">6987f3e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add Flip (F) archival card b…</tspan></text>
-      <text x="404" y="132"><tspan fill="#818CF8">80fdc7d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add Balance 4-layer relief w…</tspan></text>
-      <text x="404" y="154"><tspan fill="#38BDF8">2afb9a7</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): simplify lighting wording o…</tspan></text>
-      <text x="404" y="176"><tspan fill="#818CF8">071dde6</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): remove italics on card copy…</tspan></text>
+      <text x="404" y="66"><tspan fill="#38BDF8">0d90a0d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Update public portfolio resume (personal i…</tspan></text>
+      <text x="404" y="88"><tspan fill="#5C9DF8">4172434</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): update artwork layers</tspan></text>
+      <text x="404" y="110"><tspan fill="#38BDF8">389d673</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): replace piece nav with scala…</tspan></text>
+      <text x="404" y="132"><tspan fill="#818CF8">f075785</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add Passage 4-layer 3D paper…</tspan></text>
+      <text x="404" y="154"><tspan fill="#38BDF8">786b98e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add weighted drag-to-rotate,…</tspan></text>
+      <text x="404" y="176"><tspan fill="#818CF8">f0a4476</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add HUD control icons and ba…</tspan></text>
       <text x="404" y="198"><tspan fill="#5C9DF8">a6799fe</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(seo): add 1200x630 NOVA social preview car…</tspan></text>
       <text x="404" y="220"><tspan fill="#64748B">e5ae1e4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs(readme): update hero preview with Ceres pl…</tspan></text>
-      <text x="404" y="242"><tspan fill="#38BDF8">786b98e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add weighted drag-to-rotate,…</tspan></text>
-      <text x="404" y="264"><tspan fill="#5C9DF8">f0a4476</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add HUD control icons and ba…</tspan></text>
-      <text x="404" y="286"><tspan fill="#38BDF8">6987f3e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add Flip (F) archival card b…</tspan></text>
-      <text x="404" y="308"><tspan fill="#818CF8">80fdc7d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add Balance 4-layer relief w…</tspan></text>
-      <text x="404" y="330"><tspan fill="#38BDF8">2afb9a7</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): simplify lighting wording o…</tspan></text>
-      <text x="404" y="352"><tspan fill="#818CF8">071dde6</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): remove italics on card copy…</tspan></text>
+      <text x="404" y="242"><tspan fill="#38BDF8">0d90a0d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Update public portfolio resume (personal i…</tspan></text>
+      <text x="404" y="264"><tspan fill="#5C9DF8">4172434</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): update artwork layers</tspan></text>
+      <text x="404" y="286"><tspan fill="#38BDF8">389d673</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): replace piece nav with scala…</tspan></text>
+      <text x="404" y="308"><tspan fill="#818CF8">f075785</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add Passage 4-layer 3D paper…</tspan></text>
+      <text x="404" y="330"><tspan fill="#38BDF8">786b98e</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add weighted drag-to-rotate,…</tspan></text>
+      <text x="404" y="352"><tspan fill="#818CF8">f0a4476</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(studio): add HUD control icons and ba…</tspan></text>
       <text x="404" y="374"><tspan fill="#5C9DF8">a6799fe</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(seo): add 1200x630 NOVA social preview car…</tspan></text>
       <text x="404" y="396"><tspan fill="#64748B">e5ae1e4</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">docs(readme): update hero preview with Ceres pl…</tspan></text>
     </g>
