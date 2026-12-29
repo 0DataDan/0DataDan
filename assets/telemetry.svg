@@ -50,7 +50,7 @@
 
   <!-- LEFT COLUMN: Language Stack -->
   <text x="36" y="34" fill="#64748B" font-size="9.5" font-weight="600" letter-spacing="1.6" class="mono">LANGUAGE STACK</text>
-  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">683 CONTRIBS · 2026</text>
+  <text x="336" y="34" text-anchor="end" fill="#475569" font-size="9.5" font-weight="500" letter-spacing="1" class="mono">694 CONTRIBS · 2026</text>
 
   <text x="36" y="61" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">JavaScript</text>
   <text x="336" y="61" text-anchor="end" fill="#38BDF8" font-size="10.5" class="mono">63%</text>
@@ -90,22 +90,22 @@
   <!-- Clipped Scrolling Log Viewport -->
   <g clip-path="url(#termClip)">
     <g class="log-scroll mono" font-size="10.5">
-      <text x="404" y="66"><tspan fill="#38BDF8">0f2045d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(resume): patch VERA URI in Daniel_Pe…</tspan></text>
-      <text x="404" y="88"><tspan fill="#5C9DF8">0e1ebd3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">fix(portfolio): restore 03 // STUDIO deck…</tspan></text>
-      <text x="404" y="110"><tspan fill="#38BDF8">9e702d9</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">ui(vera): hide model identifier and…</tspan></text>
-      <text x="404" y="132"><tspan fill="#818CF8">b38830a</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">ui(vera): separate System Verificati…</tspan></text>
-      <text x="404" y="154"><tspan fill="#38BDF8">27efd66</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(portfolio): replace VERA card GIF wit…</tspan></text>
-      <text x="404" y="176"><tspan fill="#818CF8">cc3858c</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">fix(eval): map judge scores, status,…</tspan></text>
-      <text x="404" y="198"><tspan fill="#5C9DF8">724f0ce</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">fix(api): trim GEMINI_API_KEY and su…</tspan></text>
-      <text x="404" y="220"><tspan fill="#64748B">634b9c1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(portfolio): update VERA flagship lab…</tspan></text>
-      <text x="404" y="242"><tspan fill="#38BDF8">0f2045d</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(resume): patch VERA URI in Daniel_Pe…</tspan></text>
-      <text x="404" y="264"><tspan fill="#5C9DF8">0e1ebd3</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">fix(portfolio): restore 03 // STUDIO deck…</tspan></text>
-      <text x="404" y="286"><tspan fill="#38BDF8">9e702d9</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">ui(vera): hide model identifier and…</tspan></text>
-      <text x="404" y="308"><tspan fill="#818CF8">b38830a</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">ui(vera): separate System Verificati…</tspan></text>
-      <text x="404" y="330"><tspan fill="#38BDF8">27efd66</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">feat(portfolio): replace VERA card GIF wit…</tspan></text>
-      <text x="404" y="352"><tspan fill="#818CF8">cc3858c</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">fix(eval): map judge scores, status,…</tspan></text>
-      <text x="404" y="374"><tspan fill="#5C9DF8">724f0ce</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nasa-rag-engine</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">fix(api): trim GEMINI_API_KEY and su…</tspan></text>
-      <text x="404" y="396"><tspan fill="#64748B">634b9c1</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(portfolio): update VERA flagship lab…</tspan></text>
+      <text x="404" y="66"><tspan fill="#38BDF8">dabef12</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Remove Balance, tighten Perspectives margi…</tspan></text>
+      <text x="404" y="88"><tspan fill="#5C9DF8">68d9648</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): remove Balance piece from a…</tspan></text>
+      <text x="404" y="110"><tspan fill="#38BDF8">9bc556b</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore: remove unused Vite counter.js</tspan></text>
+      <text x="404" y="132"><tspan fill="#818CF8">6089823</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">pulsar</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): ignore .env files</tspan></text>
+      <text x="404" y="154"><tspan fill="#38BDF8">cbad291</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">morph</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): ignore .env files</tspan></text>
+      <text x="404" y="176"><tspan fill="#818CF8">84ce0cd</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): ignore .env files</tspan></text>
+      <text x="404" y="198"><tspan fill="#5C9DF8">9819c91</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): remove tracked raw GIMP file HU…</tspan></text>
+      <text x="404" y="220"><tspan fill="#64748B">28d77db</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): remove unused morph-demo2.…</tspan></text>
+      <text x="404" y="242"><tspan fill="#38BDF8">dabef12</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">Remove Balance, tighten Perspectives margi…</tspan></text>
+      <text x="404" y="264"><tspan fill="#5C9DF8">68d9648</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(studio): remove Balance piece from a…</tspan></text>
+      <text x="404" y="286"><tspan fill="#38BDF8">9bc556b</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nebra</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore: remove unused Vite counter.js</tspan></text>
+      <text x="404" y="308"><tspan fill="#818CF8">6089823</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">pulsar</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): ignore .env files</tspan></text>
+      <text x="404" y="330"><tspan fill="#38BDF8">cbad291</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">morph</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): ignore .env files</tspan></text>
+      <text x="404" y="352"><tspan fill="#818CF8">84ce0cd</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">0DataDan</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): ignore .env files</tspan></text>
+      <text x="404" y="374"><tspan fill="#5C9DF8">9819c91</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">nova</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): remove tracked raw GIMP file HU…</tspan></text>
+      <text x="404" y="396"><tspan fill="#64748B">28d77db</tspan><tspan fill="#475569">  </tspan><tspan fill="#E2E8F0">portfolio</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">chore(hygiene): remove unused morph-demo2.…</tspan></text>
     </g>
     <rect x="391" y="47" width="472" height="16" fill="url(#termFadeTop)"/>
     <rect x="391" y="152" width="472" height="19" fill="url(#termFadeBottom)"/>
